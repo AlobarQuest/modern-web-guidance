@@ -1,0 +1,15 @@
+# Findings a person has read and accepted, by fingerprint (fork-sync review).
+# One [[ack]] per finding: fingerprint, by, date, reason, and for an `ai` finding severity
+# (the highest accepted: low, medium or high). See onboarding-a-fork.md.
+
+[[ack]]
+fingerprint = "15dbdb4d3ee8f0a3"
+by = "devon"
+date = 2026-12-24
+reason = "AlobarQuest/modern-web-guidance Upstream sync: v1.0.5 watched-path package.json: a watched path. Devon read and accepted both changes on 2026-12-24: a version bump, Pi skill paths, and skill wording; telemetry is off by the installer's wrapper and ~/.mwgrc"
+
+[[ack]]
+fingerprint = "b71fcccc34dfeb09"
+by = "devon"
+date = 2026-12-24
+reason = "AlobarQuest/modern-web-guidance Upstream sync: v1.0.5 watched-path skills/modern-web-guidance/SKILL.md: a watched path. Devon read and accepted both changes on 2026-12-24: a version bump, Pi skill paths, and skill wording; telemetry is off by the installer's wrapper and ~/.mwgrc"
